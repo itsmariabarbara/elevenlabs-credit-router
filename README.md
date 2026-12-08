@@ -1,6 +1,6 @@
-# ElevenLabs Multi-Account Credit Tracker & Auto-TTS
+# ElevenLabs Credit Router
 
-Track remaining character credits and reset dates across multiple ElevenLabs accounts, and automatically pick the **soonest-to-reset** account with enough credits when generating speech.
+Track remaining character credits and reset dates across multiple ElevenLabs accounts, and automatically route speech generation to the **soonest-to-reset** account with enough credits.
 
 ## Features
 
@@ -28,5 +28,5 @@ Track remaining character credits and reset dates across multiple ElevenLabs acc
 ## Install as an Agent Skill
 
 ```bash
-npx skills add itsmariabarbara/elevenlabs-credit-tracker
+npx skills add itsmariabarbara/elevenlabs-credit-router
 ```
